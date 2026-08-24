@@ -7,7 +7,7 @@ export const PROFILE = {
   first: "Kanak",
   last: "Devnani",
   fullName: "Kanak Devnani",
-  tagline: "IB Student • Economics, Communication & Leadership",
+  tagline: "Finding my voice through ideas, leadership, and meaningful conversations.",
   location: "", // TODO: not stated in the source document
   email: "", // TODO: not stated in the source document
   phone: "", // TODO: not stated in the source document
@@ -15,7 +15,7 @@ export const PROFILE = {
   subheadline:
     "Whether I'm leading a Model United Nations committee, writing poetry, or exploring economics, I'm inspired by opportunities that encourage thoughtful dialogue, creativity, and positive impact.",
   bio: [
-    "Hi, I'm Kanak, an IB student with a growing interest in Economics, communication, and leadership.",
+    "Hi, I'm Kanak, an IB student with a growing interest in Economics, communication, and leadership. Whether I'm leading a Model United Nations committee, writing poetry, or exploring economics, I'm inspired by opportunities that encourage thoughtful dialogue, creativity, and positive impact.",
     "I enjoy understanding how ideas influence people and how effective communication can inspire change. Through writing, Model United Nations, teaching debate, and community initiatives, I've discovered that learning extends far beyond the classroom. Every experience has helped me become a more confident communicator, thoughtful leader, and lifelong learner.",
     "I'm driven by curiosity and the opportunity to make an impact through ideas. I enjoy asking questions, exploring different perspectives, and sharing knowledge with others. Whether I'm mentoring students, writing poetry, or participating in discussions on global issues, I believe every experience helps me grow both academically and personally.",
   ],
@@ -27,8 +27,8 @@ export const PROFILE = {
     twitter: "",
   },
   cv: "", // "↓ Download Resume" button target
-  photo: "",
-  aboutPhoto: "",
+  photo: "/placeholder-profile.png",
+  aboutPhoto: "/placeholder-about.png",
 };
 
 export const NAV = [
@@ -37,7 +37,7 @@ export const NAV = [
   {
     label: "Experience",
     children: [
-      { label: "Work & Learning", to: "/work" },
+      { label: "Current Research", to: "/work" },
       { label: "Writing & Publications", to: "/projects" },
       { label: "Interests", to: "/publications" },
     ],
