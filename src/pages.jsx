@@ -63,8 +63,8 @@ const ConnectPanel = () => (
 
 export function Home() {
   usePageMeta(
-    `${SITE} | Computer Science Student · ML & Bioengineering Research`,
-    "Junior at Bergen County Academies — machine learning researcher, cofounder of the BCA Machine Learning Club, and builder of a wearable diagnostic device for Parkinsonian motor symptoms."
+    `${SITE} | Economics • Communication & Leadership`,
+    "A n IB student with a growing interest in Economics, communication, and leadership."
   );
   return (
     <>
