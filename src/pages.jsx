@@ -148,7 +148,7 @@ export function About() {
   );
   return (
     <section className="section">
-      <PageHead title="About" eyebrow="Bergen County Academies · Class of 2027" />
+      <PageHead title="About" eyebrow="Economics • Communication & Leadership" />
 
       <Reveal>
         <div className="about-split">
@@ -163,23 +163,13 @@ export function About() {
         </div>
       </Reveal>
 
-      <SubHead title="Education" eyebrow="Rutherford, New Jersey" />
+      <SubHead title="Education" eyebrow="IB Student" />
       <div className="stack">
         {EDUCATION.map((e, i) => (
           <Reveal key={e.level + e.dates} delay={i * 70}><EducationCard e={e} /></Reveal>
         ))}
       </div>
-
-      <SubHead title="Standardized tests" />
-      <div className="stack">
-        {TEST_SCORES.map((s, i) => (
-          <Reveal key={s.exam} delay={i * 70}><ScoreCard s={s} /></Reveal>
-        ))}
-      </div>
-    </section>
-  );
-}
-
+       
 /* ---------------- list pages ---------------- */
 
 export function Work() {
